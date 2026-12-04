@@ -110,10 +110,18 @@ button:hover {
     margin-right: 0.35rem;
 }
 
-#student-table td button:nth-child(2) {
-    background-color: #0d9488;
+#student-table tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
 }
 
-#student-table td button:nth-child(2):hover {
-    background-color: #0f766e;
+#student-table tbody tr:hover {
+    background-color: #e0f2fe;
+}
+
+#student-table td button:last-child {
+    background-color: #dc2626;
+}
+
+#student-table td button:last-child:hover {
+    background-color: #b91c1c;
 }
