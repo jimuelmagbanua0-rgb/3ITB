@@ -1,1 +1,119 @@
-/* TODO: Member 5 - styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f7f9;
+    color: #16324f;
+    line-height: 1.5;
+    padding: 2rem 1rem;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 1.75rem;
+    color: #0f4c5c;
+    margin-bottom: 1.25rem;
+    border-bottom: 3px solid #0d9488;
+    padding-bottom: 0.5rem;
+}
+
+#student-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    background: #ffffff;
+    padding: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+#student-form input,
+#search {
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #16324f;
+    background: #ffffff;
+}
+
+#student-form input:focus,
+#search:focus {
+    outline: none;
+    border-color: #0d9488;
+    box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+}
+
+#search {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 0.55rem 0.9rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: #0284c7;
+    color: #ffffff;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+#cancel-btn {
+    background-color: #64748b;
+}
+
+#cancel-btn:hover {
+    background-color: #475569;
+}
+
+#student-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+#student-table th,
+#student-table td {
+    padding: 0.7rem 0.85rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#student-table thead th {
+    background-color: #0f4c5c;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#student-table tbody tr:hover {
+    background-color: #f0fdfa;
+}
+
+#student-table td button {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.82rem;
+    margin-right: 0.35rem;
+}
+
+#student-table td button:nth-child(2) {
+    background-color: #0d9488;
+}
+
+#student-table td button:nth-child(2):hover {
+    background-color: #0f766e;
+}
