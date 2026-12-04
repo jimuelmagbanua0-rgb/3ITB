@@ -24,3 +24,4 @@ try {
 } catch (PDOException $e) {
     respond(['success' => false, 'message' => 'Failed to create student'], 500);
 }
+
