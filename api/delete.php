@@ -1,7 +1,7 @@
 <?php
 require_once '../config/db.php';
 
-if ($_SERVER['REQUEST_METHOD'] !== 'DELETE' && $_SERVER['REQUEST_METHOD'] !== 'POST') {
+if ($_SERVER['REQUEST_METHOD'] !== 'DELETE') {
     respond(['success' => false, 'message' => 'Method not allowed'], 405);
 }
 
