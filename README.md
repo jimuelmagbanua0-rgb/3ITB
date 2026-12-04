@@ -57,3 +57,4 @@ student-records-crud/
 5. A teammate reviews it, then the leader merges it
 
 Team motto: TBD
+- **Patrick Malana (Member 3 - Read):** Keep it simple and clean.
